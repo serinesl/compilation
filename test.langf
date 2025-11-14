@@ -1,0 +1,19 @@
+CONST INT tic=56;
+INT HG_21, art, loop6;
+FLOAT JK, L7, M66_0;
+BOOL opinion;
+
+BEGIN
+art := 2;
+HG_21 := art + 3 * 2;
+JK := HG_21 + 1.5;
+opinion := (art == 2);
+For (loop6 :=1, loop6<=10, loop6) {
+  art := art + 1;
+}
+If (art == 2) {
+  art := 5;
+} else {
+  art := 6;
+}
+END
